@@ -21,3 +21,5 @@ Owner decisions / state for the first Play Store release:
 **How to apply:** for future releases bump versionCode, upload to production directly; never touch the shared consent screen without thinking of slm_web; see [[safety-references-wbsedcl-indian]].
 
 - supabase/HOLD_profiles_privacy.sql must NOT be run until slm_web stops reading other users' rows from `profiles` directly.
+
+**Update 2026-11-21:** 1.0.0 (2) was rejected 17 Nov (Misleading Claims: missing source link for government information). Fixed: store description opens with "Not a government app" + 6 official source links; in-app Settings → «তথ্যসূত্র ও ঘোষণা» (lib/features/more/sources_page.dart). Resubmitted as **1.0.0 (2003)**, Modules 1–5 only via `--dart-define=SLM_MAX_MODULE=5` (Module 6 built but locked). Owner pressed "Submit 11 changes for review" on 2026-11-21; status "in review". Next store version must have versionCode > 2003 (owner's phone had a 2002 test build from the other machine, signed with a different key). Upload AAB is 205 MB: the owner drags it into Play Console (browser tool can't upload >10 MB). Owner chose no in-app update prompt (Play auto-update is enough).

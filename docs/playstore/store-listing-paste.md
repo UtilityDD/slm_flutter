@@ -1,4 +1,4 @@
-# Store listing: paste-ready (21 Nov 2026 — sources + not-a-government-app notice added after the 17 Nov Misleading Claims rejection)
+# Store listing: paste-ready (29 Nov 2026 — general electrical-worker/lineman safety; no government names or links, owner decision after the second rejection)
 
 Updated from `store-listing.md` to match the 1.0.0 build (Subrata's recorded voice, videos,
 lucky toolbox, life skills, simplified menu). Default listing language: **English (United States)**.
@@ -13,9 +13,7 @@ A Bangla (bn-BD) translation can be added later, after the owner gives the natur
 ## Full description (≤ 4000)
 
 ```
-Not a government app: SmartLineman is an independent training app. It does not represent any government entity and is not affiliated with WBSEDCL, the Central Electricity Authority (CEA) or any government body. Official sources are listed below.
-
-SmartLineman is a Bangla safety-training game for electricity distribution linemen in West Bengal. Learn the real steps of field work by playing them, learn from your mistakes, and get home safe every day.
+SmartLineman is a Bangla safety-training game for electrical workers and linemen. Learn the real steps of field work by playing them, learn from your mistakes, and get home safe every day.
 
 The ladder
 One tap from home opens a ladder of levels: watch and learn first, then do the job hands-on. Each module ends with a rank gate. Mistakes add to your death count; careful work earns stars.
@@ -37,7 +35,7 @@ How it teaches
 • The lucky toolbox: surprise quizzes on the ladder, with life-skill lessons to win
 
 Monthly lineman league
-Admin-verified linemen earn league points by clearing levels. District, state and all-time boards. You can hide your name on the board. The league is for honour only: no money and no prizes.
+Verified linemen earn league points by clearing levels. District, state and all-time boards. You can hide your name on the board. The league is for honour only: no money and no prizes.
 
 Play without an account
 Start at once as a guest. Sign in with Google to save your progress and join the league.
@@ -45,18 +43,9 @@ Start at once as a guest. Sign in with Google to save your progress and join the
 No ads. No purchases.
 
 Important
-• This is a training aid. It does not replace your employer's official training, rules, permit-to-work or your supervisor's instructions. Always follow your organisation's procedures in the field.
-• SmartLineman is not an official app of any electricity utility or government body and is not affiliated with them.
+• SmartLineman is an independent training game made for general electrical safety awareness. It is not linked to any electricity company or authority.
+• It does not replace your employer's training, rules, permit-to-work or your supervisor's instructions. Always follow your organisation's procedures in the field.
 • Electrical accidents and deaths are shown for training purposes.
-
-Sources of the safety information (official)
-The safety rules in the lessons and levels follow these official documents (also listed in the app under Settings → Sources and notice):
-• CEA (Measures relating to Safety and Electric Supply) Regulations, 2023 — Central Electricity Authority, Govt. of India: https://cea.nic.in/regulations/notified-regulations?lang=en
-• WBSEDCL Safety Manual: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Safety_Manual%202025_16_10.pdf
-• WBSEDCL safety circulars: https://portal.wbsedcl.in/irj/go/km/docs/internet/new_website/Safety_Circular.html
-• WBSEDCL public safety guide: https://www.wbsedcl.in/irj/go/km/docs/internet/new_website/pdf/Public_Safety.pdf
-• Bureau of Indian Standards (IS standards for gloves, fuse wire and PPE): https://www.bis.gov.in/
-• Ministry of Power, Govt. of India: https://powermin.gov.in/
 
 Privacy policy: https://smartlinemanapp.github.io/privacy_policy/smartlineman.html
 Contact: smartlinemanapp@gmail.com
